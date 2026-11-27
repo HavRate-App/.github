@@ -25,7 +25,7 @@
 | 平台 | 技术栈 | 源码仓库 | 安装包下载 |
 | --- | --- | --- | --- |
 | **Android**（Android 7.0+） | Kotlin · Jetpack Compose · Material 3 | [havrate-android](https://github.com/HavRate-App/havrate-android) | [Releases](https://github.com/HavRate-App/havrate-android/releases) |
-| **iOS / iPadOS / macOS**（iOS 17.6+ / macOS） | Swift · SwiftUI（原生多端） | [havrate-apple](https://github.com/HavRate-App/havrate-apple) | [Releases](https://github.com/HavRate-App/havrate-apple/releases) |
+| **iOS / iPadOS / macOS**（iOS 17.6+ / macOS 14+） | Swift · SwiftUI（原生多端） | [havrate-apple](https://github.com/HavRate-App/havrate-apple) | [Releases](https://github.com/HavRate-App/havrate-apple/releases) |
 
 ---
 
